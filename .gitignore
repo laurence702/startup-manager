@@ -24,6 +24,7 @@ htmlcov/
 
 # MacOS
 .DS_Store
+**/.DS_Store
 
 # Frontend (Vue/Node)
 node_modules/
